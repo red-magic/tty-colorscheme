@@ -47,7 +47,7 @@ update_gogh() {
     sed -i 's|color05="40318D"|color05="7869C4"|' "${tmp_dir}/c64"
     sed -i 's|color13="40318D"|color13="7869C4"|' "${tmp_dir}/c64"
 
-    rm -vf "${gogh_dir}"/*
+    rm -vf "${gogh_dir:?}"/*
     cp -vf "${tmp_dir}"/* "${gogh_dir}"
 }
 
